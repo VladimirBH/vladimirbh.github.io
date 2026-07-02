@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title data-i18n="meta_title">
+            Владимир Бурбах — C#/.NET Developer
+        </title>
+        <meta
+            name="description"
+            content="Портфолио Владимира Бурбаха — C#/.NET Developer, ASP.NET Core, PostgreSQL, WPF, Avalonia."
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="page-bg">
+            <span class="blob blob-one"></span>
+            <span class="blob blob-two"></span>
+            <span class="blob blob-three"></span>
+        </div>
+
+        <header class="header">
+            <nav class="nav">
+                <a href="#" class="logo magnetic">VB</a>
+
+                <button class="nav-toggle" aria-label="Открыть меню">☰</button>
+
+                <div class="nav-links">
+                    <a href="#about" data-i18n="nav_about">О себе</a>
+                    <a href="#skills" data-i18n="nav_skills">Навыки</a>
+                    <a href="#projects" data-i18n="nav_projects">Проекты</a>
+                    <a href="#experience" data-i18n="nav_experience">Опыт</a>
+                    <a href="#contacts" data-i18n="nav_contacts">Контакты</a>
+                </div>
+
+                <div class="lang-switch" aria-label="Language switcher">
+                    <button class="lang-btn active" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero section">
+                <div class="hero-content reveal">
+                    <p class="eyebrow" data-i18n="hero_eyebrow">
+                        C# / .NET / Backend
+                    </p>
+                    <h1 data-i18n="hero_title">Владимир Бурбах</h1>
+                    <p class="hero-text" data-i18n="hero_text">
+                        Начинающий C#/.NET-разработчик. Интересуюсь
+                        backend-разработкой, проектированием архитектуры
+                        приложений и баз данных.
+                    </p>
+                    <div class="hero-actions">
+                        <a
+                            class="btn primary magnetic"
+                            href="https://github.com/VladimirBH"
+                            target="_blank"
+                            rel="noreferrer"
+                            data-i18n="btn_github"
+                            >GitHub</a
+                        >
+                        <a
+                            class="btn secondary magnetic"
+                            href="mailto:vladimirburbah07@gmail.com"
+                            data-i18n="btn_contact"
+                            >Написать</a
+                        >
+                    </div>
+                </div>
+
+                <div class="hero-card reveal tilt-card">
+                    <div class="avatar">VB</div>
+                    <div>
+                        <h2 data-i18n="hero_card_title">
+                            Стажёр C#/.NET Developer
+                        </h2>
+                        <p data-i18n="hero_card_text">
+                            ASP.NET Core · EF Core · PostgreSQL · WPF · Avalonia
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="section grid-section">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="about_label">О себе</p>
+                    <h2 data-i18n="about_title">Что я ищу</h2>
+                </div>
+                <div class="content-card reveal">
+                    <p data-i18n="about_p1">
+                        Окончил Новгородский государственный университет по
+                        направлению «Информатика и вычислительная техника» с
+                        отличием. Основной стек — C# и .NET. Хочу развиваться в
+                        коммерческой backend-разработке и получить опыт работы в
+                        сильной инженерной команде.
+                    </p>
+                    <p data-i18n="about_p2">
+                        В проектах стараюсь не просто использовать готовые
+                        решения, а разобраться, почему выбран именно такой
+                        подход: как устроена архитектура, как проектируется база
+                        данных и как код будет поддерживаться дальше.
+                    </p>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="skills_label">Навыки</p>
+                    <h2 data-i18n="skills_title">Hard Skills</h2>
+                </div>
+
+                <div class="skills">
+                    <div class="skill-group reveal">
+                        <h3 data-i18n="skill_backend">Backend</h3>
+                        <ul>
+                            <li>C#</li>
+                            <li>.NET</li>
+                            <li>ASP.NET Core Web API</li>
+                            <li>REST API</li>
+                            <li>JWT Authentication</li>
+                            <li>Swagger / OpenAPI</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3 data-i18n="skill_data">Data</h3>
+                        <ul>
+                            <li>PostgreSQL</li>
+                            <li>SQL</li>
+                            <li>Entity Framework Core</li>
+                            <li>LINQ</li>
+                            <li data-i18n="skill_db_design">
+                                Проектирование БД
+                            </li>
+                            <li data-i18n="skill_migrations">Миграции</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3>Desktop</h3>
+                        <ul>
+                            <li>WPF</li>
+                            <li>Avalonia UI</li>
+                            <li>MVVM</li>
+                            <li>ReactiveUI</li>
+                            <li>XAML</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3>Tools</h3>
+                        <ul>
+                            <li>Git / GitHub</li>
+                            <li>Docker, Docker Compose</li>
+                            <li>Visual Studio</li>
+                            <li>DBeaver</li>
+                            <li>pgAdmin</li>
+                            <li data-i18n="skill_python">
+                                Python, базовый уровень
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <h2 class="soft-title" data-i18n="soft_title">
+                        Soft Skills
+                    </h2>
+                    <div class="soft-skills">
+                        <span data-i18n="soft_1"
+                            >Быстро разбираюсь в новых технологиях</span
+                        >
+                        <span data-i18n="soft_2"
+                            >Умею доводить проект до результата</span
+                        >
+                        <span data-i18n="soft_3"
+                            >Внимателен к читаемости кода</span
+                        >
+                        <span data-i18n="soft_4">Открыт к обратной связи</span>
+                        <span data-i18n="soft_5"
+                            >Люблю разбираться в архитектурных решениях</span
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="projects_label">
+                        Проекты
+                    </p>
+                    <h2 data-i18n="projects_title">Основные проекты</h2>
+                </div>
+
+                <div class="project-grid">
+                    <article class="project-card reveal tilt-card">
+                        <div class="project-top">
+                            <h3>CSB Online Store</h3>
+                            <a
+                                href="https://github.com/VladimirBH/CSBOnlineStore"
+                                target="_blank"
+                                rel="noreferrer"
+                                >GitHub →</a
+                            >
+                        </div>
+                        <p data-i18n="project_store">
+                            REST API интернет-магазина на ASP.NET Core с
+                            PostgreSQL, Entity Framework Core,
+                            JWT-аутентификацией и Swagger.
+                        </p>
+                        <div class="tags">
+                            <span>ASP.NET Core</span><span>EF Core</span
+                            ><span>PostgreSQL</span><span>JWT</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal tilt-card">
+                        <div class="project-top">
+                            <h3>Metal Avalonia Reactive</h3>
+                        </div>
+                        <p data-i18n="project_metal">
+                            Приложение на Avalonia UI и ReactiveUI для работы с
+                            базами данных и формирования отчетов.
+                        </p>
+                        <div class="tags">
+                            <span>Avalonia</span><span>ReactiveUI</span
+                            ><span>C#</span><span>MVVM</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal tilt-card">
+                        <div class="project-top">
+                            <h3>ORM Study</h3>
+                            <a
+                                href="https://github.com/VladimirBH/ORMStudy"
+                                target="_blank"
+                                rel="noreferrer"
+                                >GitHub →</a
+                            >
+                        </div>
+                        <p data-i18n="project_orm">
+                            Учебный проект для изучения ORM, Entity Framework
+                            Core и работы приложения с базой данных.
+                        </p>
+                        <div class="tags">
+                            <span>C#</span><span>EF Core</span><span>ORM</span
+                            ><span>SQL</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal tilt-card">
+                        <div class="project-top">
+                            <h3>Learning MVC</h3>
+                            <a
+                                href="https://github.com/VladimirBH/LearningMVC"
+                                target="_blank"
+                                rel="noreferrer"
+                                >GitHub →</a
+                            >
+                        </div>
+                        <p data-i18n="project_mvc">
+                            Учебный проект по ASP.NET MVC, маршрутизации,
+                            контроллерам, представлениям и базовой структуре
+                            web-приложения.
+                        </p>
+                        <div class="tags">
+                            <span>ASP.NET MVC</span><span>C#</span
+                            ><span>Web</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal tilt-card">
+                        <div class="project-top">
+                            <h3>CSB Prog WPF</h3>
+                            <a
+                                href="https://github.com/VladimirBH/CSB_Prog_WPF"
+                                target="_blank"
+                                rel="noreferrer"
+                                >GitHub →</a
+                            >
+                        </div>
+                        <p data-i18n="project_wpf">
+                            WPF-приложение с пользовательским интерфейсом,
+                            работой с данными и применением паттерна MVVM.
+                        </p>
+                        <div class="tags">
+                            <span>WPF</span><span>C#</span><span>MVVM</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal tilt-card">
+                        <div class="project-top">
+                            <h3>Diploma Machine Learning</h3>
+                            <a
+                                href="https://github.com/VladimirBH/diploma_machine_learning"
+                                target="_blank"
+                                rel="noreferrer"
+                                >GitHub →</a
+                            >
+                        </div>
+                        <p data-i18n="project_ml">
+                            Учебный Python-проект по обработке данных и
+                            знакомству с задачами машинного обучения.
+                        </p>
+                        <div class="tags">
+                            <span>Python</span><span>ML</span><span>Data</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="experience" class="section">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="experience_label">
+                        Опыт
+                    </p>
+                    <h2 data-i18n="experience_title">Работа и практика</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <span class="date" data-i18n="exp_1_date"
+                            >август 2024 — настоящее время</span
+                        >
+                        <h3 data-i18n="exp_1_title">
+                            Программист · ООО «СИС-ИНЖИНИРИНГ»
+                        </h3>
+                        <p data-i18n="exp_1_text">
+                            Разработка приложения на Avalonia UI и C# для
+                            управления базами данных и формирования отчетов для
+                            производственных задач.
+                        </p>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <span class="date" data-i18n="exp_2_date"
+                            >январь 2023 — настоящее время</span
+                        >
+                        <h3 data-i18n="exp_2_title">
+                            Преподаватель · Политехнический колледж НовГУ
+                        </h3>
+                        <p data-i18n="exp_2_text">
+                            Преподавание дисциплин по базам данных,
+                            инструментальным средствам разработки и компьютерным
+                            сетям. Руководство дипломными проектами.
+                        </p>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <span class="date" data-i18n="exp_3_date"
+                            >декабрь 2021 — декабрь 2022</span
+                        >
+                        <h3 data-i18n="exp_3_title">
+                            Лаборант · Лаборатория автономного транспорта НовГУ
+                        </h3>
+                        <p data-i18n="exp_3_text">
+                            Участие в разработке программного продукта для
+                            расчета траектории движения грузового автомобиля на
+                            парковочное место.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education" class="section grid-section">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="education_label">
+                        Образование
+                    </p>
+                    <h2 data-i18n="education_title">НовГУ</h2>
+                </div>
+                <div class="content-card reveal">
+                    <p data-i18n="education_p1">
+                        <strong>Информатика и вычислительная техника</strong
+                        ><br />
+                        Высшее образование, диплом бакалавра с отличием, 2026.
+                    </p>
+                    <p data-i18n="education_p2">
+                        <strong>Программирование в компьютерных системах</strong
+                        ><br />
+                        Среднее профессиональное образование, диплом с отличием,
+                        2022.
+                    </p>
+                </div>
+            </section>
+
+            <section id="contacts" class="section contacts">
+                <div class="reveal">
+                    <p class="section-label" data-i18n="contacts_label">
+                        Контакты
+                    </p>
+                    <h2 data-i18n="contacts_title">Связаться со мной</h2>
+                    <div class="contact-links">
+                        <a href="mailto:vladimirburbah07@gmail.com"
+                            >vladimirburbah07@gmail.com</a
+                        >
+                        <a href="tel:+79116043450">+7 911 604-34-50</a>
+                        <a
+                            href="https://github.com/VladimirBH"
+                            target="_blank"
+                            rel="noreferrer"
+                            >github.com/VladimirBH</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <button class="to-top" aria-label="Наверх">↑</button>
+
+        <footer class="footer">
+            <p>© <span id="year"></span> Владимир Бурбах</p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
